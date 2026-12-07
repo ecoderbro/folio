@@ -1,0 +1,14 @@
+{
+  "name": "Folio – Offline PDF Maker",
+  "short_name": "Folio",
+  "description": "Build PDFs from images and text, with watermarks. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eef1",
+  "theme_color": "#0b5c63",
+  "icons": [
+    {"src": "image/icon.jpg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any"},
+    {"src": "image/icon.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any"}
+  ]
+}
